@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="要不要去？告诉纠结终结所你的精力和顾虑，AI 帮你决定去还是不去，并给出回复建议。">
+  <title>要不要去 · 纠结终结所</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="choice-page theme-attend">
+  <header class="site-header site-header--compact">
+    <a class="brand" href="../index.html" aria-label="纠结终结所首页">
+      <span class="brand-mark" aria-hidden="true">?</span>
+      <span class="brand-name">纠结终结所</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../history.html">历史记录</a>
+      <a href="../index.html#how-it-works">使用说明</a>
+    </nav>
+    <a class="back-home" href="../index.html">
+      <span aria-hidden="true">←</span>
+      回首页
+    </a>
+  </header>
+
+  <main class="choice-main">
+    <section class="choice-intro">
+      <div class="choice-intro-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          DECISION ROOM / 07
+        </p>
+        <h1>这个局，<br><span>要不要去？</span></h1>
+        <p class="intro-text">
+          想去又嫌麻烦，不去又怕错过。
+          把你的精力和顾虑说出来，我们帮你决定去还是不去，还附赠一句体面的回复。
+        </p>
+      </div>
+      <div class="choice-badge" aria-hidden="true">
+        <span class="choice-badge-index">NO. 07</span>
+        <span class="badge-emoji">🚪</span>
+        <span class="badge-label">要 不 要 去</span>
+      </div>
+    </section>
+
+    <section class="workbench">
+      <div class="workbench-head">
+        <span class="workbench-index">07 / 07</span>
+        <span class="workbench-note">AI 拍板 · 绝不和稀泥</span>
+      </div>
+
+      <form class="ask-form ask-form--page" data-decision-form data-category="attend" novalidate>
+        <label class="form-label" for="attend-question">这个局，到底值不值得去？</label>
+        <textarea
+          id="attend-question"
+          name="question"
+          rows="3"
+          maxlength="300"
+          placeholder="比如：同事周五晚上聚餐，我最近很累，也不喝酒。去了怕尴尬，不去怕不合群，到底去不去？"
+          required
+        ></textarea>
+
+        <div class="ask-meta">
+          <div class="example-chips" aria-label="示例问题">
+            <span class="chips-label">没头绪？试试：</span>
+            <button class="chip" type="button" data-fill-question="前同事结婚邀请我去，关系一般，红包和路程都是负担，要不要去？">普通同事婚礼</button>
+            <button class="chip" type="button" data-fill-question="朋友临时约我今晚吃饭，我已经连续加班三天了，想休息又怕扫兴，去不去？">临时饭局</button>
+          </div>
+          <span class="char-hint"><span data-char-count>0</span>/300</span>
+        </div>
+
+        <div class="form-footer">
+          <p class="form-tip">告诉我：和谁、什么场合、你真正担心的是什么。</p>
+          <button class="ask-submit ask-submit--solid" type="submit">
+            <span class="btn-label">帮我决定</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="result-card result-card--page" data-result hidden aria-live="polite">
+        <div class="result-head">
+          <span class="result-kicker">已经有答案了</span>
+          <span class="result-spark" aria-hidden="true">✦</span>
+        </div>
+        <p class="result-decision" data-result-decision></p>
+        <p class="result-reason" data-result-reason></p>
+        <div class="result-next">
+          <span>下一步</span>
+          <p data-result-next></p>
+        </div>
+        <button class="result-again" type="button" data-reset>
+          再纠结一次 <span aria-hidden="true">↺</span>
+        </button>
+      </div>
+
+      <div class="error-box" data-error hidden role="alert"></div>
+    </section>
+
+    <section class="choice-tips" aria-labelledby="attend-tips-title">
+      <div class="choice-tips-head">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          QUICK TIPS
+        </p>
+        <h2 id="attend-tips-title">赴约小贴士</h2>
+      </div>
+      <div class="tips-grid">
+        <article class="tip-card">
+          <span class="tip-index">01</span>
+          <h3>先看精力</h3>
+          <p>身体和情绪都在喊累的时候，勉强赴约通常换不来真正的社交快乐。</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-index">02</span>
+          <h3>分清“想不去”和“该不去”</h3>
+          <p>一时社恐不等于长期回避。问问自己：错过这次，真的会遗憾吗？</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-index">03</span>
+          <h3>拒绝也可以很温柔</h3>
+          <p>提前说明、表达感谢、给出替代时间，比临时放鸽子更让人舒服。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--compact">
+    <p class="footer-meta">纠结终结所 · 要不要去诊室</p>
+    <p class="footer-copy">© <span data-year>2026</span> 纠结终结所</p>
+  </footer>
+
+  <script src="../storage.js"></script>
+  <script src="../ai.js"></script>
+  <script src="../settings.js"></script>
+  <script src="../decision.js"></script>
+</body>
+</html>

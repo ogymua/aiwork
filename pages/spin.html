@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="命运转盘：写下 2-8 个选项，把选择交给天意。">
+  <title>命运转盘 · 纠结终结所</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="spin-page">
+  <header class="site-header site-header--compact">
+    <a class="brand" href="../index.html" aria-label="纠结终结所首页">
+      <span class="brand-mark" aria-hidden="true">?</span>
+      <span class="brand-name">纠结终结所</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../history.html">历史记录</a>
+      <a href="../index.html#how-it-works">使用说明</a>
+    </nav>
+    <a class="back-home" href="../index.html">
+      <span aria-hidden="true">←</span>
+      回首页
+    </a>
+  </header>
+
+  <main class="spin-main">
+    <section class="spin-intro">
+      <div>
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          FUN FIRST AID / C
+        </p>
+        <h1>把选择<br><span>交给天意。</span></h1>
+        <p class="intro-text">
+          有些选择不需要理由，只需要一点点运气。
+          写下你的选项，转一下，然后愿赌服输。
+        </p>
+      </div>
+      <div class="spin-sticker" aria-hidden="true">
+        <span>LUCKY</span>
+        <strong>?</strong>
+        <span>WHEEL</span>
+      </div>
+    </section>
+
+    <section class="spin-layout">
+      <div class="spin-panel">
+        <div class="workbench-head">
+          <span class="workbench-index">C / 01</span>
+          <span class="workbench-note">转盘不负责讲道理</span>
+        </div>
+
+        <label class="form-label" for="spin-options">写下你的选项</label>
+        <textarea
+          id="spin-options"
+          name="options"
+          rows="7"
+          maxlength="200"
+          spellcheck="false"
+          placeholder="每行一个选项"
+        >火锅
+日料
+麻辣烫
+盖饭</textarea>
+
+        <div class="spin-options-meta">
+          <span>每行一个 · 2 到 8 个</span>
+          <span data-spin-count>4 个选项</span>
+        </div>
+
+        <div class="spin-actions">
+          <p class="form-tip">如果结果不满意，说明你心里其实已经有答案了。</p>
+          <button class="spin-button" type="button" data-spin-button>
+            <span class="spin-button-label">把选择交给天意</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="error-box" data-spin-error hidden role="alert"></div>
+      </div>
+
+      <div class="spin-stage" data-spin-stage>
+        <div class="spin-pointer" aria-hidden="true"></div>
+        <div class="spin-wheel-shell">
+          <canvas
+            class="spin-canvas"
+            data-spin-canvas
+            width="720"
+            height="720"
+            role="img"
+            aria-label="命运转盘，点击左侧按钮开始旋转"
+          ></canvas>
+          <div class="spin-hub" aria-hidden="true">天意</div>
+        </div>
+
+        <div class="spin-result" data-spin-result hidden aria-live="polite">
+          <span class="spin-result-kicker">天意说</span>
+          <strong class="spin-result-text" data-spin-result-text></strong>
+          <button class="spin-again" type="button" data-spin-again>
+            再转一次 <span aria-hidden="true">↺</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <p class="spin-disclaimer">转盘结果仅供娱乐，重要决定还是要自己做主。</p>
+  </main>
+
+  <footer class="site-footer site-footer--compact">
+    <p class="footer-meta">纠结终结所 · 趣味急救</p>
+    <p class="footer-copy">© <span data-year>2026</span> 纠结终结所</p>
+  </footer>
+
+  <script src="../storage.js"></script>
+  <script src="../settings.js"></script>
+  <script src="../spin.js"></script>
+</body>
+</html>

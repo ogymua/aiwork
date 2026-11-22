@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="穿什么？告诉纠结终结所天气、场合和心情，AI 帮你搭配一套立刻能出门的穿搭。">
+  <title>穿什么 · 纠结终结所</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="choice-page theme-wear">
+  <header class="site-header site-header--compact">
+    <a class="brand" href="../index.html" aria-label="纠结终结所首页">
+      <span class="brand-mark" aria-hidden="true">?</span>
+      <span class="brand-name">纠结终结所</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../history.html">历史记录</a>
+      <a href="../index.html#how-it-works">使用说明</a>
+    </nav>
+    <a class="back-home" href="../index.html">
+      <span aria-hidden="true">←</span>
+      回首页
+    </a>
+  </header>
+
+  <main class="choice-main">
+    <section class="choice-intro">
+      <div class="choice-intro-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          DECISION ROOM / 02
+        </p>
+        <h1>今天，<br><span>穿什么？</span></h1>
+        <p class="intro-text">
+          衣柜塞得满满当当，却总觉得少一件？
+          告诉我今天的天气和场合，再难搭的早晨也能三秒出门。
+        </p>
+      </div>
+      <div class="choice-badge" aria-hidden="true">
+        <span class="choice-badge-index">NO. 02</span>
+        <span class="badge-emoji">👕</span>
+        <span class="badge-label">穿 什 么</span>
+      </div>
+    </section>
+
+    <section class="workbench">
+      <div class="workbench-head">
+        <span class="workbench-index">02 / 07</span>
+        <span class="workbench-note">AI 拍板 · 绝不和稀泥</span>
+      </div>
+
+      <form class="ask-form ask-form--page" data-decision-form data-category="wear" novalidate>
+        <label class="form-label" for="wear-question">先说说你的衣柜和今天</label>
+        <textarea
+          id="wear-question"
+          name="question"
+          rows="3"
+          maxlength="300"
+          placeholder="比如：今天 18℃，要去见客户，下班还要和朋友吃饭。想穿得专业一点，但别太正式。"
+          required
+        ></textarea>
+
+        <div class="ask-meta">
+          <div class="example-chips" aria-label="示例问题">
+            <span class="chips-label">没头绪？试试：</span>
+            <button class="chip" type="button" data-fill-question="周末去公园野餐，20℃左右，想穿得舒服又上镜，选卫衣还是衬衫？">野餐穿什么</button>
+            <button class="chip" type="button" data-fill-question="第一次和喜欢的人约会，晚上有点凉，想穿得温柔但不刻意，怎么搭？">约会怎么搭</button>
+          </div>
+          <span class="char-hint"><span data-char-count>0</span>/300</span>
+        </div>
+
+        <div class="form-footer">
+          <p class="form-tip">天气、场合、颜色偏好，说得越具体越好。</p>
+          <button class="ask-submit ask-submit--solid" type="submit">
+            <span class="btn-label">帮我决定</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="result-card result-card--page" data-result hidden aria-live="polite">
+        <div class="result-head">
+          <span class="result-kicker">这套，就它了</span>
+          <span class="result-spark" aria-hidden="true">✦</span>
+        </div>
+        <p class="result-decision" data-result-decision></p>
+        <p class="result-reason" data-result-reason></p>
+        <div class="result-next">
+          <span>下一步</span>
+          <p data-result-next></p>
+        </div>
+        <button class="result-again" type="button" data-reset>
+          再纠结一次 <span aria-hidden="true">↺</span>
+        </button>
+      </div>
+
+      <div class="error-box" data-error hidden role="alert"></div>
+    </section>
+
+    <section class="choice-tips" aria-labelledby="wear-tips-title">
+      <div class="choice-tips-head">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          QUICK TIPS
+        </p>
+        <h2 id="wear-tips-title">拍板小贴士</h2>
+      </div>
+      <div class="tips-grid">
+        <article class="tip-card">
+          <span class="tip-index">01</span>
+          <h3>温度比风度重要</h3>
+          <p>告诉我体感温度和室内外时间，比只说“今天穿什么”有用得多。</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-index">02</span>
+          <h3>从一件主角开始</h3>
+          <p>先决定最想穿的外套或裙子，其余的围绕它搭配，速度快一倍。</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-index">03</span>
+          <h3>舒服就是赢</h3>
+          <p>需要一直扯衣角、拉裤腰的搭配，再好看也不值得。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--compact">
+    <p class="footer-meta">纠结终结所 · 穿什么诊室</p>
+    <p class="footer-copy">© <span data-year>2026</span> 纠结终结所</p>
+  </footer>
+
+  <script src="../storage.js"></script>
+  <script src="../ai.js"></script>
+  <script src="../settings.js"></script>
+  <script src="../decision.js"></script>
+</body>
+</html>

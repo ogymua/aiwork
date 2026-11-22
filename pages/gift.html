@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="送什么礼物？告诉纠结终结所预算、关系和场合，AI 帮你挑一份有心意又不踩雷的礼物。">
+  <title>送什么礼物 · 纠结终结所</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="choice-page theme-gift">
+  <header class="site-header site-header--compact">
+    <a class="brand" href="../index.html" aria-label="纠结终结所首页">
+      <span class="brand-mark" aria-hidden="true">?</span>
+      <span class="brand-name">纠结终结所</span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../index.html">首页</a>
+      <a href="../history.html">历史记录</a>
+      <a href="../index.html#how-it-works">使用说明</a>
+    </nav>
+    <a class="back-home" href="../index.html">
+      <span aria-hidden="true">←</span>
+      回首页
+    </a>
+  </header>
+
+  <main class="choice-main">
+    <section class="choice-intro">
+      <div class="choice-intro-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          DECISION ROOM / 06
+        </p>
+        <h1>这次，<br><span>送什么礼物？</span></h1>
+        <p class="intro-text">
+          预算有限、关系微妙，又不想送得太普通？
+          说说对方是什么样的人，我们帮你挑一份有心意、不踩雷的礼物。
+        </p>
+      </div>
+      <div class="choice-badge" aria-hidden="true">
+        <span class="choice-badge-index">NO. 06</span>
+        <span class="badge-emoji">🎁</span>
+        <span class="badge-label">送 什 么 礼 物</span>
+      </div>
+    </section>
+
+    <section class="workbench">
+      <div class="workbench-head">
+        <span class="workbench-index">06 / 07</span>
+        <span class="workbench-note">AI 拍板 · 绝不和稀泥</span>
+      </div>
+
+      <form class="ask-form ask-form--page" data-decision-form data-category="gift" novalidate>
+        <label class="form-label" for="gift-question">对方是谁，为什么送？</label>
+        <textarea
+          id="gift-question"
+          name="question"
+          rows="3"
+          maxlength="300"
+          placeholder="比如：好朋友生日，预算 200 元。她最近喜欢露营和咖啡，家里东西很多，不想再送摆件了。"
+          required
+        ></textarea>
+
+        <div class="ask-meta">
+          <div class="example-chips" aria-label="示例问题">
+            <span class="chips-label">没头绪？试试：</span>
+            <button class="chip" type="button" data-fill-question="第一次去男朋友家见家长，预算 300 元，带什么礼物比较得体？">第一次见家长</button>
+            <button class="chip" type="button" data-fill-question="同事离职送什么小礼物？预算 100 元，想实用一点，不要太隆重。">同事离职礼物</button>
+          </div>
+          <span class="char-hint"><span data-char-count>0</span>/300</span>
+        </div>
+
+        <div class="form-footer">
+          <p class="form-tip">告诉我：预算、关系、场合，以及对方最近喜欢什么。</p>
+          <button class="ask-submit ask-submit--solid" type="submit">
+            <span class="btn-label">帮我决定</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="result-card result-card--page" data-result hidden aria-live="polite">
+        <div class="result-head">
+          <span class="result-kicker">就送这个</span>
+          <span class="result-spark" aria-hidden="true">✦</span>
+        </div>
+        <p class="result-decision" data-result-decision></p>
+        <p class="result-reason" data-result-reason></p>
+        <div class="result-next">
+          <span>下一步</span>
+          <p data-result-next></p>
+        </div>
+        <button class="result-again" type="button" data-reset>
+          再纠结一次 <span aria-hidden="true">↺</span>
+        </button>
+      </div>
+
+      <div class="error-box" data-error hidden role="alert"></div>
+    </section>
+
+    <section class="choice-tips" aria-labelledby="gift-tips-title">
+      <div class="choice-tips-head">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          QUICK TIPS
+        </p>
+        <h2 id="gift-tips-title">送礼小贴士</h2>
+      </div>
+      <div class="tips-grid">
+        <article class="tip-card">
+          <span class="tip-index">01</span>
+          <h3>预算先说清楚</h3>
+          <p>预算不是尴尬的事。范围越明确，越容易挑到体面又合适的礼物。</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-index">02</span>
+          <h3>送“会用”的</h3>
+          <p>比起落灰的摆件，对方日常生活里真能用上的东西通常更受欢迎。</p>
+        </article>
+        <article class="tip-card">
+          <span class="tip-index">03</span>
+          <h3>心意可以写在卡片里</h3>
+          <p>礼物不必贵重，一句认真写的话，往往比价格更能被记住。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--compact">
+    <p class="footer-meta">纠结终结所 · 送什么礼物诊室</p>
+    <p class="footer-copy">© <span data-year>2026</span> 纠结终结所</p>
+  </footer>
+
+  <script src="../storage.js"></script>
+  <script src="../ai.js"></script>
+  <script src="../settings.js"></script>
+  <script src="../decision.js"></script>
+</body>
+</html>

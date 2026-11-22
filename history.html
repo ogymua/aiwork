@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="查看纠结终结所为你保存的每一次提问和最终决定。记录只保存在当前浏览器。">
+  <title>历史记录 · 纠结终结所</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="history-page">
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="纠结终结所首页">
+      <span class="brand-mark" aria-hidden="true">?</span>
+      <span class="brand-name">纠结终结所</span>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航">
+      <a href="./index.html">首页</a>
+      <a href="./history.html" aria-current="page">历史记录</a>
+      <a href="./index.html#how-it-works">使用说明</a>
+    </nav>
+
+    <a class="back-home" href="./index.html">
+      <span aria-hidden="true">←</span>
+      回首页
+    </a>
+  </header>
+
+  <main class="history-main">
+    <section class="history-hero">
+      <div class="history-hero-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          YOUR DECISION LOG
+        </p>
+        <h1>你的每一次<br><span>果断</span>，都算数。</h1>
+        <p class="history-intro">
+          这里存着你曾经纠结过的问题，和 AI 给你的最终答案。
+          偶尔回来看看，会发现自己其实一直在向前走。
+        </p>
+      </div>
+
+      <aside class="history-stats" aria-label="累计决定次数">
+        <span class="history-stats-icon" aria-hidden="true">✦</span>
+        <span class="history-stats-label">已终结</span>
+        <strong class="history-stats-number" data-history-count data-counter-value>0</strong>
+        <span class="history-stats-unit">次纠结</span>
+        <span class="history-stats-note">只保存在当前浏览器</span>
+      </aside>
+    </section>
+
+    <section class="history-section" aria-labelledby="history-title">
+      <div class="history-section-head">
+        <h2 id="history-title">历史记录</h2>
+        <p>最近 100 条 · 按时间倒序</p>
+      </div>
+
+      <div class="empty-history" data-history-empty hidden>
+        <span class="empty-history-emoji" aria-hidden="true">🍰</span>
+        <h3>这里还空空的</h3>
+        <p>你还没有纠结过，去首页试试吧。</p>
+        <a class="cta-band-button" href="./index.html#quick-pick">
+          去终结一个纠结
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <ol class="history-list" data-history-list hidden></ol>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--compact">
+    <p class="footer-meta">纠结终结所 · 本地历史记录</p>
+    <p class="footer-copy">© <span data-year>2026</span> 纠结终结所</p>
+  </footer>
+
+  <script src="./storage.js"></script>
+  <script src="./settings.js"></script>
+  <script src="./history.js"></script>
+</body>
+</html>
