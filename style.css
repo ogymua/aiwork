@@ -4474,3 +4474,42 @@ body.is-thinking .wheel-wrap {
     transition-duration: 0.01ms !important;
   }
 }
+/* 适配马卡龙梦幻风的 GitHub 按钮 */
+.github-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px; /* 文字和箭头的间距 */
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #a06b8c; /* 文字用柔和的暗玫瑰色，比纯黑更融合 */
+    text-decoration: none;
+    border-radius: 20px; /* 大圆角，更可爱 */
+    background: rgba(255, 255, 255, 0.6); /* 半透明白色背景，打造毛玻璃感 */
+    backdrop-filter: blur(10px); /* 背景模糊效果 */
+    -webkit-backdrop-filter: blur(10px); /* 兼容 Safari */
+    border: 1px solid rgba(255, 255, 255, 0.8); /* 高光白边框 */
+    box-shadow: 0 4px 12px rgba(235, 180, 200, 0.2); /* 淡淡的粉色阴影 */
+    transition: all 0.3s ease;
+}
+
+/* 鼠标悬停时的梦幻交互效果 */
+.github-btn:hover {
+    color: #d87da9; /* 悬停时文字变成粉色 */
+    background: rgba(255, 255, 255, 0.9); /* 背景更亮 */
+    box-shadow: 0 6px 16px rgba(235, 180, 200, 0.4); /* 阴影加深 */
+    transform: translateY(-2px); /* 微微向上浮动 */
+}
+
+/* 箭头的微调 */
+.github-btn span {
+    font-size: 16px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+/* 悬停时箭头向右上角飞 */
+.github-btn:hover span {
+    transform: translate(2px, -2px); 
+}
